@@ -188,5 +188,46 @@ https://lapse.hackclub.com/timelapse/rQG-F8ZIK_1B
 
 Time Spent: 00:42
 
+# BUILD
 
+## Part 1
 
+Began by assembling the frame which involved attaching the 3D printed parts to the aluminium extrusion using m5 bolts and then attaching the v wheels to the gantry carriage and putting it onto the frame so the wheels allow it to slide along the rail. 
+
+https://lapse.hackclub.com/timelapse/MPVT1h-pILlq    Lapse was still broken so I have timestamped photos below
+
+<img width="2560" height="1143" alt="2026-12-31" src="https://github.com/user-attachments/assets/eb152680-6ed7-4976-821f-0db07aeb8c9e" />
+
+<img width="2560" height="1312" alt="2026-12-31 (1)" src="https://github.com/user-attachments/assets/d9dbc8df-e1a0-410c-9815-9a6b9bb665c8" />
+
+Time Spent: 00:18
+
+## Part 2
+
+Started soldering components onto the PCB like the sockets headers and capacitors
+
+https://lapse.hackclub.com/timelapse/Ztux5DTDPGyV   Lapse was still broken so I have timestamped photos below
+
+<img width="2560" height="858" alt="2026-12-31 (2)" src="https://github.com/user-attachments/assets/de81ac3b-b8ea-46d6-8ee2-2daa7d9d314b" />
+
+<img width="2560" height="1235" alt="2026-12-31 (3)" src="https://github.com/user-attachments/assets/c111fb1c-8414-42df-a582-ef19bd9ed6ab" />
+
+Time Spent: 00:36
+
+## Part 3
+
+Soldered more components onto the PCB like the motor, ldr moisture sensor, final limit switch, l293d. Most of these required really long wires to be able to be connected while in position on frame
+
+https://lapse.hackclub.com/timelapse/_aAToKb4OCc5 Lapse was still broken so I have timestamped photos below
+
+<img width="2560" height="981" alt="2026-12-31 (4)" src="https://github.com/user-attachments/assets/fda3c0a8-058f-41a0-b2cb-6d92ba362cc3" />
+
+<img width="2560" height="834" alt="2026-12-31 (5)" src="https://github.com/user-attachments/assets/d42aacfe-174a-498d-8fbc-aa589a942021" />
+
+<img width="2560" height="1008" alt="2026-12-31 (6)" src="https://github.com/user-attachments/assets/b25ba4eb-04f0-4e61-865d-e5a8dc01eb8e" />
+
+<img width="2560" height="723" alt="2026-12-31 (7)" src="https://github.com/user-attachments/assets/8e9e4488-d722-4ee8-9d32-3bba5ca73cd8" />
+
+![Uploading 2026-12-31 (9).png…]()
+
+Time Spent: 01:59
