@@ -1,4 +1,4 @@
-## 2nd July 2026: Wiring and schematics
+<img width="2560" height="1217" alt="2026-12-31 (9)" src="https://github.com/user-attachments/assets/21be0d81-d942-445e-a494-7614be759975" />## 2nd July 2026: Wiring and schematics
 I began the project by creating a schematic for all the wiring of the components. I decided to use an arduino uno: I know it's outdated and there are better microcontroller boards but the circuit components for this project are very simple and I already had two availale. I first decided to do this in KiCad however the pin numbering and labelling was confusing me so I switched over to tinker cad as I was using an arduino uno. This made it much easier to create a full schematic. Then I used really basic code to just simply test each component by produing a basic output on the simulation and confirmed the wiring was correct. 
 
 Schematic:
@@ -228,6 +228,53 @@ https://lapse.hackclub.com/timelapse/_aAToKb4OCc5 Lapse was still broken so I ha
 
 <img width="2560" height="723" alt="2026-12-31 (7)" src="https://github.com/user-attachments/assets/8e9e4488-d722-4ee8-9d32-3bba5ca73cd8" />
 
-![Uploading 2026-12-31 (9).png…]()
+<img width="2560" height="1217" alt="2026-12-31 (9)" src="https://github.com/user-attachments/assets/9d536279-f6ba-42cc-8f1b-4661934f3628" />
 
 Time Spent: 01:59
+
+## Part 3
+
+Troubleshooted to see why PCB was not working. Checked each component on breadboard to ensure they were all functioning as expected which they were. Then tried reflowing and adding sodler to all the connections to see if a loose connection would be fixed and then retested but still no luck. 
+
+https://lapse.hackclub.com/timelapse/wQlS9qUX01y3
+
+https://lapse.hackclub.com/timelapse/5zWx0O5wKztb (Sorry for weird angle, lapse only works on phone)
+
+<img width="339" height="163" alt="image" src="https://github.com/user-attachments/assets/eb1333d5-0787-4636-ae59-992705a19b32" />
+
+Time Spent: 01:16
+
+## Part 4
+
+As PCB was still not working, I decided to test entire functionality on a breadboard
+
+https://lapse.hackclub.com/timelapse/2P2BqeU3inz_
+
+<img width="355" height="155" alt="image" src="https://github.com/user-attachments/assets/63e734d4-610a-44e0-b7d4-c338c72030a0" />
+
+Time Spent: 01:04
+
+## Part 5
+
+As PCB was still not working, I decided to test entire functionality on a breadboard. Although, after connecting everything up I couldn't get it to work on breadboard either. 
+
+https://lapse.hackclub.com/timelapse/2P2BqeU3inz_
+
+<img width="355" height="155" alt="image" src="https://github.com/user-attachments/assets/63e734d4-610a-44e0-b7d4-c338c72030a0" />
+
+Time Spent: 01:04
+
+## Part 6
+
+I made a couple of changes to the code to make sure my pins matched the code and checked continuity and voltage using a multimeter. It turned out a small section of the breadboard was broken where my l293d was so I used a smaller breadboard and attatced it to the larger one using dupont wires and when I retested it, I got it to work. So I began attaching the electronics to the frame
+
+<img width="1374" height="491" alt="image" src="https://github.com/user-attachments/assets/798f211c-7290-47b2-9957-15d2d6e6077f" />
+
+<img width="1485" height="605" alt="image" src="https://github.com/user-attachments/assets/3cc252bc-1069-42c3-8833-d311275a043c" />
+
+<img width="821" height="530" alt="image" src="https://github.com/user-attachments/assets/06710788-a0d4-497b-b5ce-d49607160456" />
+
+https://lapse.hackclub.com/timelapse/ieyYCbNYsfHT
+
+Time Spent: 02:06
+
