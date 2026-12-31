@@ -16,7 +16,7 @@ const int moisturePin = A1;
 const int LlimitPin = A2;
 const int RlimitPin = A3;
 
-//Pulley motor
+//Pully motor
 const int motorIN1 = 8;
 const int motorIN2 = 7;
 const int motorEN = 6;
@@ -25,19 +25,19 @@ const int motorEN = 6;
 const int motorIN3 = 12;
 const int motorIN4 = 13;
 
-//Settings
+//settings
 const int moistureThreshold = 700;
 const int lightChangeLimit = 50;
 
-//Pos Settings
-const int moveTime = 800; // time in ms betwwen positions
+//Position Settings
+const int moveTime = 800; 
 
 int currentPos = 1;
 int bestPos = 1;
 int prevLight = 0;
 
 unsigned long lastSearch = 0;
-unsigned long searchInterval = 300000; // 300000ms = 5 mins
+unsigned long searchInterval = 300000; // = 5 mins
 
 void setup() {
     Serial.begin(9600);
@@ -86,7 +86,7 @@ void loop() {
     delay(500);
 }
 
-// Scanning for Sun
+// Scan for Sun
 
 void SunScan() {
     lcd.clear();
@@ -233,7 +233,7 @@ void stopPump() {
     digitalWrite(motorIN4, LOW);    
 }
 
-// Display on LCD
+// Display to LCD
 
 void displayInfo() {
     int light = analogRead(ldrPin);
